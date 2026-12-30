@@ -1,7 +1,7 @@
 #!name=自来水Token自动提取(试用)
-#!desc=打开自来水小程序时自动提取 ntAuth 写入正式版存储(wg_water_token),免手动粘贴。仅请求侧读取请求头,不改流量。若小程序卡住请立即停用本模块。
+#!desc=救援工具,平时停用。令牌失效时:启用本模块→打开一次自来水小程序(会卡,等弹出已提取通知)→停用。自动提取 ntAuth 写入正式版存储,免手动粘贴。
 #!category=水电气
-#!version=0.1.0
+#!version=0.1.1
 
 [Script]
 WG-Water-Token = type=http-request, pattern=^https://www\.xazls\.com/wpg/, script-path=https://raw.githubusercontent.com/duduskying/water-gas-surge/main/wg-water-token.js?v=010, timeout=5
